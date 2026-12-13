@@ -1,10 +1,23 @@
- User-agent: *
+User-agent: *
 Allow: /
-
-# Block Wix API remnants
 Disallow: /_api/
 Disallow: /_partials/
 Disallow: /book-online
-Disallow: /index.html
+
+# AI assistants and AI search may read the site (so they can recommend the laundry)
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-SearchBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
 
 Sitemap: https://www.abcdclean.com/sitemap.xml
