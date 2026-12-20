@@ -188,3 +188,17 @@
   [zoneSel, pickEl, retEl].forEach(function (e) { e.addEventListener('change', function () { render(); track(e.id + ':' + (e.type === 'checkbox' ? e.checked : e.value)); }); });
   render();
 })();
+
+/* Order tracking: opens Babels on WhatsApp with the order number */
+(function () {
+  var f = document.getElementById('trkf'); if (!f) return;
+  var i = document.getElementById('trk'), m = document.getElementById('trkm');
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var n = (i.value || '').replace(/\D/g, '').slice(-4);
+    if (n.length !== 4) { m.textContent = 'מספר ההזמנה הוא 4 ספרות, מופיע בהודעת האישור מבאבלס'; i.focus(); return; }
+    m.textContent = '';
+    if (typeof trackEvent === 'function') trackEvent('click', 'order-tracking', 'home');
+    window.open('https://wa.me/972504556003?text=' + encodeURIComponent('מעקב ' + n), '_blank', 'noopener');
+  });
+})();

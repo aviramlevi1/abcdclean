@@ -163,8 +163,8 @@ gtag('consent','default',{analytics_storage:c==='yes'?'granted':'denied',ad_stor
 <section class="sec-sm" id="track">
   <div class="wrap">
     <div class="card track">
-      <div style="flex:1 1 360px;display:flex;flex-direction:column;gap:8px"><h2 style="font-size:28px">איפה ההזמנה שלי?</h2><p style="color:var(--muted)">מקלידים את מספר הטלפון ורואים אם הכביסה בטיפול, מוכנה או בדרך אליכם.</p><span class="soon">[בפיתוח – יחובר למערכת ההזמנות]</span></div>
-      <form onsubmit="return false"><label class="sr" for="trk">מספר טלפון</label><input id="trk" type="tel" inputmode="tel" autocomplete="tel" placeholder="מספר טלפון"><button class="btn btn-p" type="submit">בדיקת סטטוס</button></form>
+      <div style="flex:1 1 360px;display:flex;flex-direction:column;gap:8px"><h2 style="font-size:28px">איפה ההזמנה שלי?</h2><p style="color:var(--muted)">מקלידים את מספר ההזמנה (4 הספרות מהודעת האישור), ובאבלס עונה בוואטסאפ אם הכביסה בטיפול, מוכנה או בדרך אליכם. זמין 24/7.</p></div>
+      <form id="trkf" novalidate><label class="sr" for="trk">מספר הזמנה</label><input id="trk" type="text" inputmode="numeric" pattern="[0-9]{4}" maxlength="8" autocomplete="off" placeholder="מספר הזמנה, למשל 4821" required><button class="btn btn-p" type="submit">בדיקת סטטוס בוואטסאפ</button><span id="trkm" class="soon" role="status" aria-live="polite"></span></form>
       <div class="status" aria-hidden="true"><span class="done">התקבלה</span><span class="done">בטיפול</span><span class="now">מוכנה לאיסוף</span><span>בדרך אליך</span></div>
     </div>
   </div>
