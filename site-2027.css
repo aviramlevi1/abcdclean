@@ -336,3 +336,8 @@ a.svc:hover{border-color:var(--line-2);color:var(--ink)}
 .sbtn-fb{background:#1877F2}
 .sbtn-tt{background:#111}
 @media (max-width:520px){.social-btns{width:100%}.sbtn{flex:1 1 100%}}
+
+.vids{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.vid{margin:0;padding:0;overflow:hidden}
+.vid video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#0B2545}
+.vid figcaption{padding:14px 18px;font-weight:600}
