@@ -77,6 +77,11 @@
       "source": "/bot",
       "destination": "/chati",
       "permanent": true
+    },
+    {
+      "source": "/menashim",
+      "destination": "/magshimim",
+      "permanent": true
     }
   ],
   "headers": [
